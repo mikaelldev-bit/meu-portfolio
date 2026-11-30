@@ -1,0 +1,21 @@
+RESUMO DOS ROTEIROS — PORTFÓLIO WEB
+
+ATIVIDADE 1 — Arquitetura e Semântica (HTML5)
+Objetivo: portfólio pessoal e profissional com trabalhos, projetos, experiências, habilidades, formação e resultados.
+Planejamento: wireframe com header, nav, main, article e footer.
+Conteúdo: títulos hierárquicos, listas, tabela, imagens com alt e formulário de contato.
+Teste: abrir com Live Server e validar HTML.
+
+ATIVIDADE 2 — HTML5, CSS, JavaScript e Deploy
+Organização: css/style.css e js/script.js; integrar CSS no head e JavaScript antes do fechamento do body; usar Google Fonts.
+CSS: variáveis, reset, Flexbox no cabeçalho, main com largura máxima, cards, Grid, tabela e formulário.
+Responsividade: media query em 768px e teste em dispositivo móvel.
+JavaScript: impedir reload, validar dados e exibir feedback no formulário.
+Deploy: revisar caminhos, validar HTML/CSS, testar desktop/mobile e publicar em GitHub Pages (Settings > Pages > main / root).
+Comprovações: links do Pages e repositório, validações W3C, wireframe, prints desktop/mobile e apresentação.
+
+PENDÊNCIAS DO PROJETO
+- Personalizar os textos de placeholder.
+- Adicionar a foto em assets/foto-perfil.jpg.
+- Realizar os testes e capturar evidências reais.
+- O formulário demonstra validação e feedback; não envia mensagens reais sem backend ou serviço externo.
