@@ -1,0 +1,1 @@
+Adicione aqui a foto enviada com o nome exato `foto-perfil.png`. O HTML já usa esse caminho: `assets/foto-perfil.png`.
