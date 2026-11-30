@@ -1,19 +1,21 @@
 # Portfólio pessoal e profissional — Mikael Adryan Pereira Cardoso
 
-Projeto desenvolvido com HTML5, CSS3 e JavaScript, com conteúdo baseado no currículo fornecido.
+Portfólio desenvolvido com HTML5, CSS3 e JavaScript, com informações baseadas no currículo.
 
 ## Estrutura
 - `index.html`: apresentação, experiência, formação, habilidades e contato.
-- `css/style.css`: identidade visual e layout responsivo.
-- `js/script.js`: ano automático e feedback local do formulário.
-- `wireframe.svg`: planejamento visual.
-- `resumo-dos-pdfs.txt`: resumo dos requisitos da atividade.
+- `css/style.css`: identidade visual, componentes e layout responsivo.
+- `js/script.js`: ano automático e validação/feedback do formulário.
+- `assets/foto-perfil.png`: foto de perfil referenciada no HTML.
+- `wireframe.svg` e `resumo-dos-pdfs.txt`: materiais da atividade.
+
+## Foto de perfil
+O HTML já referencia `assets/foto-perfil.png`. Coloque a imagem nesta pasta com esse nome exato para que ela apareça no site.
 
 ## Observações
-- Os dados de formação, experiência e habilidades foram transcritos/adaptados do currículo.
-- A foto foi deixada de fora, conforme solicitado.
-- O formulário demonstra validação e feedback no navegador; não envia e-mails nem armazena mensagens.
-- O currículo não informa hobbies nem horários de disponibilidade, por isso esses dados não foram inventados.
+- Conteúdo profissional e formação adaptados do currículo.
+- O formulário apresenta validação e retorno visual no navegador; não envia e-mails nem armazena mensagens.
+- Não foram inventados hobbies ou horários de disponibilidade.
 
-## Testes e publicação
-Abra `index.html` com Live Server, teste em desktop e celular e valide HTML/CSS. Para publicar no GitHub Pages, configure Settings > Pages, branch `main` e pasta `/(root)`.
+## Publicação
+Com o GitHub Pages ativado para a branch `main` e a pasta raiz, os commits são publicados automaticamente após alguns minutos.
