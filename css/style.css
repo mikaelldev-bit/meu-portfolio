@@ -54,3 +54,73 @@
   .hero-portrait img { width: 100%; height: clamp(430px, 120vw, 570px); min-height: 0; object-fit: contain; object-position: center bottom; transform: none; }
   .portrait-caption { position: static; }
 }
+
+
+.hero{width:100%;max-width:var(--max);overflow:clip}
+.hero-word{max-width:100%;font-size:clamp(6.2rem,17.2vw,15.8rem);letter-spacing:-.075em;transform:scaleX(.78);transform-origin:left center;line-height:.86;top:35px;left:0}
+.hero-layout,.hero-intro,.hero-portrait,.hero-side-note{min-width:0}
+.hero-portrait{position:relative}
+.portrait-label{width:100%;gap:10px;align-items:center;white-space:nowrap;overflow:hidden}
+.portrait-label span{flex:0 0 auto}
+.portrait-stamp{right:12px;bottom:24%;font-size:clamp(2.2rem,4vw,3.5rem);line-height:.82;max-width:fit-content}
+.portrait-caption{max-width:100%;overflow-wrap:anywhere}
+.site-header{gap:14px;min-width:0}
+.logo{flex-shrink:0;white-space:nowrap}
+.header-availability{min-width:0;text-align:right;white-space:normal}
+@media(max-width:1100px){
+.hero-layout{grid-template-columns:minmax(0,1fr) minmax(260px,40%);gap:3vw;padding-top:48px}
+.hero-side-note{display:none}
+.hero-word{font-size:clamp(6rem,18vw,13rem);top:70px}
+.hero h1{font-size:clamp(3.7rem,8.5vw,6.4rem)}
+.hero-portrait img{width:100%;height:clamp(380px,58vw,570px);min-height:0;object-fit:contain;object-position:center bottom;transform:none}
+.portrait-label{position:static!important;padding:0 0 8px!important}
+.portrait-caption{position:static!important;margin-top:8px}
+.portrait-stamp{right:10px;bottom:24%}
+}
+@media(max-width:700px){
+.site-header{height:auto;min-height:62px;padding:12px 5vw;flex-wrap:wrap}
+.logo small{margin-left:5px}
+.header-availability{font-size:.48rem;max-width:45%;line-height:1.45}
+.hero{min-height:0;padding:0 5vw}
+.hero-topline{gap:10px;flex-wrap:wrap;font-size:.47rem;padding:14px 0}
+.hero-topline span:last-child{text-align:right}
+.hero-word{top:125px;left:-1%;font-size:clamp(5rem,19vw,8.3rem);letter-spacing:-.08em;transform:scaleX(.72);opacity:.68}
+.hero-layout{grid-template-columns:minmax(0,1fr);gap:25px;padding:38px 0 28px}
+.hero-intro{padding:0;position:relative;z-index:2}
+.hero h1{font-size:clamp(3.6rem,16vw,6rem);line-height:.87;margin-bottom:20px}
+.hero-description{font-size:.82rem;max-width:38ch}
+.hero-portrait{width:min(100%,430px);justify-self:center;margin:0 auto;align-self:auto}
+.hero-portrait img{display:block;width:100%;height:clamp(390px,115vw,550px);min-height:0;max-height:none;object-fit:contain;object-position:center bottom;transform:none}
+.portrait-label{position:static!important;display:flex!important;justify-content:space-between;padding:0 2px 8px!important;font-size:.52rem}
+.portrait-label span{margin-left:auto}
+.portrait-stamp{right:12px;bottom:22%;font-size:2.5rem}
+.portrait-caption{position:static!important;display:flex;flex-wrap:wrap;font-size:.48rem;line-height:1.5;margin-top:8px}
+.hero-bottom{gap:10px;font-size:.46rem;padding:14px 0}
+.section-pad{padding:62px 5vw}
+.about-columns{grid-template-columns:minmax(0,1fr)}
+.about-bottom{grid-template-columns:minmax(0,1fr)}
+.section-heading{grid-template-columns:minmax(0,1fr)}
+.experience-row{grid-template-columns:48px minmax(0,1fr) 14px;gap:10px}
+.exp-content{min-width:0}
+.exp-content h3{overflow-wrap:anywhere}
+.exp-tags{overflow-wrap:anywhere}
+.skills-layout,.contact-section{grid-template-columns:minmax(0,1fr)}
+.education-list>div{grid-template-columns:90px minmax(0,1fr)}
+.skill-tags span{max-width:100%;overflow-wrap:anywhere}
+.contact-details>a,.location-row{grid-template-columns:36px minmax(0,1fr) 16px;gap:10px}
+.contact-details strong{overflow-wrap:anywhere}
+.site-footer{align-items:center}
+}
+@media(max-width:380px){
+.logo{font-size:1rem}
+.logo small{font-size:.43rem}
+.header-availability{max-width:42%;font-size:.44rem}
+.hero-word{font-size:18vw;transform:scaleX(.7);top:138px}
+.hero h1{font-size:15.5vw}
+.round-link{font-size:.52rem;gap:10px}
+.portrait-stamp{right:8px;font-size:2.1rem}
+.experience-row{grid-template-columns:40px minmax(0,1fr) 10px;gap:8px}
+.exp-number{font-size:1.5rem}
+.exp-number span{font-size:.4rem}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important}}
