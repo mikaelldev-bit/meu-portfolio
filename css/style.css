@@ -180,3 +180,87 @@
  .portrait-caption{overflow-wrap:anywhere}
 }
 @media(prefers-reduced-motion:reduce){.hero-word{transition:none!important}}
+
+
+/* Mobile layout pass based on actual phone screenshot */
+@media screen and (max-width: 700px) {
+  html, body { width:100%; max-width:100%; overflow-x:hidden; }
+  .site-header {
+    height:auto!important; min-height:58px; padding:14px 5vw!important;
+    display:flex!important; flex-wrap:nowrap!important; align-items:center;
+    justify-content:space-between; gap:12px;
+  }
+  .site-header .portfolio-wordmark { flex:0 0 auto; font-size:.68rem!important; letter-spacing:.08em; }
+  .header-availability { flex:0 1 auto; max-width:55%!important; font-size:.48rem!important; line-height:1.4; text-align:right; }
+  .hero { width:100%; max-width:100%; padding:0 5vw!important; min-height:0!important; overflow:hidden; }
+  .hero-topline {
+    display:flex; flex-wrap:nowrap!important; justify-content:space-between;
+    gap:10px; padding:13px 0!important; font-size:.46rem!important;
+  }
+  .hero-topline span { min-width:0; white-space:normal; }
+  .hero-topline span:last-child { text-align:right; }
+  /* Decorative giant word was colliding with the name on narrow screens. */
+  .hero-word { display:none!important; }
+  .hero-layout {
+    display:flex!important; flex-direction:column!important; align-items:stretch;
+    gap:24px!important; padding:30px 0 18px!important; margin:0;
+  }
+  .hero-intro { order:0; width:100%; min-width:0; padding:0!important; margin:0; }
+  .script-line { font-size:clamp(1.55rem,7vw,2.15rem); margin-bottom:5px; }
+  .hero h1 {
+    font-size:clamp(3.7rem,15.2vw,5.8rem)!important;
+    line-height:.84!important; letter-spacing:-.065em; margin:0 0 17px!important;
+    overflow-wrap:normal; word-break:normal;
+  }
+  .hero .role { font-size:.7rem!important; line-height:1.75; margin:0 0 17px; }
+  .hero-description { max-width:36ch!important; font-size:.86rem!important; line-height:1.75!important; margin:0 0 22px; }
+  .round-link { display:inline-flex; max-width:100%; box-sizing:border-box; padding:14px 13px; font-size:.54rem!important; }
+  .hero-portrait {
+    order:1; display:flex!important; flex-direction:column; position:relative;
+    width:min(100%,390px)!important; max-width:100%; min-width:0;
+    margin:0 auto!important; padding:0; align-self:center;
+  }
+  .portrait-label {
+    display:flex!important; position:static!important; width:100%;
+    justify-content:space-between; padding:0 1px 9px!important;
+    font-size:.52rem!important; line-height:1.4; overflow:visible!important;
+  }
+  .hero-portrait img {
+    display:block; width:100%!important; height:auto!important;
+    max-height: min(118vw, 490px)!important; min-height:0!important;
+    aspect-ratio: 3 / 4; object-fit:contain!important; object-position:center bottom!important;
+    transform:none!important; margin:0 auto;
+    mask-image:none!important; -webkit-mask-image:none!important;
+  }
+  .portrait-caption {
+    position:static!important; display:flex; flex-direction:column; gap:4px;
+    margin:9px 0 0!important; font-size:.47rem!important; line-height:1.5;
+  }
+  .hero-side-note { display:none!important; }
+  .hero-bottom {
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    gap:8px; padding:14px 0 20px; font-size:.48rem;
+  }
+  .section-pad { padding:62px 5vw!important; }
+  .about-section,.experience-section,.skills-section,.contact-section { min-width:0; }
+  .about-columns,.skills-layout,.contact-section { grid-template-columns:minmax(0,1fr)!important; }
+  .experience-row { grid-template-columns:42px minmax(0,1fr) 12px!important; gap:9px!important; }
+  .exp-content,.contact-details,.education-block,.skills-block { min-width:0; }
+  .education-list>div { grid-template-columns:86px minmax(0,1fr)!important; gap:6px 12px; }
+  .contact-details>a,.location-row { grid-template-columns:34px minmax(0,1fr) 14px!important; gap:9px!important; }
+  .contact-details strong { overflow-wrap:anywhere; }
+  .site-footer { display:flex; flex-wrap:wrap; align-items:center; gap:12px; padding:22px 5vw!important; }
+  .site-footer span { width:100%; order:3; }
+}
+@media screen and (max-width: 390px) {
+  .header-availability { max-width:50%!important; font-size:.42rem!important; }
+  .hero-topline { font-size:.41rem!important; }
+  .hero-layout { gap:20px!important; padding-top:24px!important; }
+  .hero h1 { font-size:15vw!important; }
+  .hero .role { font-size:.62rem!important; }
+  .hero-description { font-size:.8rem!important; }
+  .hero-portrait { width:100%!important; }
+  .hero-portrait img { max-height:115vw!important; }
+  .experience-row { grid-template-columns:35px minmax(0,1fr) 10px!important; gap:7px!important; }
+  .exp-number { font-size:1.4rem!important; }
+}
