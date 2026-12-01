@@ -124,3 +124,59 @@
 .exp-number span{font-size:.4rem}
 }
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important}}
+
+
+/* Final layout correction: wordmark, hero lettering and responsive overflow */
+.portfolio-wordmark{
+  display:inline-flex;align-items:center;justify-content:center;
+  font:600 .72rem var(--mono);letter-spacing:.12em;color:var(--white);
+}
+.site-header .portfolio-wordmark{font-size:.72rem}
+.site-footer .portfolio-wordmark{font-size:.65rem}
+.hero-word{
+  left:0!important;right:0;width:100%;max-width:100%;
+  top:30px!important;
+  font-size:clamp(6rem,17.5vw,15rem)!important;
+  letter-spacing:-.065em!important;
+  line-height:.82!important;
+  transform:scaleX(.76)!important;
+  transform-origin:left top!important;
+  overflow:visible;opacity:.96;
+}
+.hero{overflow:hidden;overflow:clip}
+.hero-layout{position:relative}
+.hero-portrait img{object-fit:contain!important;object-position:center bottom!important}
+.portrait-label{left:0;right:0;max-width:100%;box-sizing:border-box}
+.portrait-caption{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:900px){
+ .hero-word{top:78px!important;font-size:clamp(5.5rem,19vw,11rem)!important;transform:scaleX(.72)!important}
+ .hero-layout{grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:3vw}
+ .hero-portrait{min-width:0}
+}
+@media(max-width:700px){
+ .site-header{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:8px}
+ .site-header .portfolio-wordmark{font-size:.62rem;letter-spacing:.07em}
+ .header-availability{max-width:52%;font-size:.46rem;line-height:1.35}
+ .hero-topline{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;font-size:.45rem}
+ .hero-topline span{min-width:0;overflow-wrap:anywhere}
+ .hero-word{top:120px!important;left:0!important;font-size:clamp(4.6rem,18.5vw,7.8rem)!important;transform:scaleX(.7)!important;opacity:.72}
+ .hero-layout{grid-template-columns:minmax(0,1fr)!important;padding-top:36px;gap:22px}
+ .hero-intro{min-width:0}
+ .hero-portrait{width:min(100%,430px);margin:0 auto;min-width:0}
+ .hero-portrait img{width:100%;height:clamp(390px,112vw,540px);min-height:0;max-height:none}
+ .portrait-label{display:flex!important;position:static!important;white-space:normal;overflow:visible;padding:0 0 7px!important}
+ .portrait-label span{margin-left:auto}
+ .portrait-caption{position:static!important;font-size:.46rem;line-height:1.5}
+ .hero-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:7px}
+ .site-footer .portfolio-wordmark{font-size:.58rem}
+}
+@media(max-width:390px){
+ .site-header .portfolio-wordmark{font-size:.56rem}
+ .header-availability{max-width:48%;font-size:.42rem}
+ .hero-topline{font-size:.41rem}
+ .hero-word{font-size:17.5vw!important;transform:scaleX(.68)!important}
+ .hero h1{font-size:15vw}
+ .round-link{max-width:100%;font-size:.48rem;gap:8px}
+ .portrait-caption{overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){.hero-word{transition:none!important}}
