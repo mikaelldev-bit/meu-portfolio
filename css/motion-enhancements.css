@@ -1,0 +1,42 @@
+/* Complemento de movimento — preserva o style.css original */
+html { scroll-behavior: smooth; }
+
+/* Sem JavaScript, o conteúdo continua visível. */
+html:not(.motion-ready) .reveal { opacity: 1 !important; transform: none !important; }
+
+html.motion-ready .reveal {
+  opacity: 0;
+  transform: translate3d(0, 30px, 0);
+  transition: opacity 760ms cubic-bezier(.22,.68,0,1), transform 760ms cubic-bezier(.22,.68,0,1);
+  transition-delay: var(--reveal-delay, 0ms) !important;
+  will-change: opacity, transform;
+}
+html.motion-ready .reveal.visible { opacity: 1; transform: translate3d(0,0,0); }
+
+.hero-word { translate: 0 var(--hero-scroll, 0px); will-change: translate; }
+
+/* Indicador discreto do progresso da página */
+body::before {
+  content: ""; position: fixed; inset: 0 auto auto 0; width: 100%; height: 2px;
+  z-index: 9999; pointer-events: none; background: var(--red, #e20d24);
+  transform: scaleX(var(--scroll-progress, 0)); transform-origin: left center;
+}
+
+.experience-row, .education-list > div, .skill-tags > span {
+  transition: opacity 650ms ease, transform 650ms cubic-bezier(.22,.68,0,1), border-color 220ms ease, background 220ms ease;
+}
+html.motion-ready .experience-row, html.motion-ready .education-list > div, html.motion-ready .skill-tags > span {
+  opacity: 0; transform: translate3d(0, 16px, 0);
+}
+html.motion-ready .experience-row.motion-in, html.motion-ready .education-list > div.motion-in, html.motion-ready .skill-tags > span.motion-in {
+  opacity: 1; transform: translate3d(0,0,0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  html.motion-ready .reveal, html.motion-ready .experience-row, html.motion-ready .education-list > div, html.motion-ready .skill-tags > span {
+    opacity: 1 !important; transform: none !important; translate: none !important;
+    transition: none !important; will-change: auto !important;
+  }
+  body::before { display: none; }
+}
