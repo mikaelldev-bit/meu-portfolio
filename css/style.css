@@ -205,3 +205,21 @@
     transform: scaleX(.78) !important;
   }
 }
+
+
+/* Navegação superior por áreas do portfólio */
+.primary-nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,27px);min-width:0}
+.primary-nav a{font: .57rem var(--mono);letter-spacing:.035em;color:#c3bec1;white-space:nowrap;transition:color .2s ease}
+.primary-nav a:hover,.primary-nav a:focus-visible{color:var(--red)}
+.primary-nav a:focus-visible{outline:1px solid var(--red);outline-offset:5px}
+@media(max-width:900px){
+  .site-header{height:auto;min-height:72px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+  .primary-nav{order:3;width:100%;justify-content:center;gap:clamp(12px,3vw,25px);padding-top:5px}
+}
+@media(max-width:620px){
+  .site-header{row-gap:10px}
+  .primary-nav{justify-content:flex-start;gap:0;overflow-x:auto;padding:5px 0 3px;scrollbar-width:none}
+  .primary-nav::-webkit-scrollbar{display:none}
+  .primary-nav a{font-size:.53rem;padding:5px 11px 5px 0;margin-right:11px;border-right:1px solid var(--line)}
+  .primary-nav a:last-child{border-right:0;margin-right:0}
+}
