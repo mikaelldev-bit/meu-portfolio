@@ -243,3 +243,21 @@
   background: var(--red-dark);
   border-color: var(--red-dark);
 }
+
+/* Restaurar o tamanho e o posicionamento da foto do hero */
+@media (min-width: 901px) {
+  .hero-portrait img {
+    width: 112%;
+    height: min(690px, calc(100svh - 125px));
+    min-height: 560px;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: translateX(-2%);
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-portrait img {
+    height: clamp(430px, 120vw, 570px);
+  }
+}
